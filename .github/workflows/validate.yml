@@ -1,0 +1,37 @@
+name: Validate sample files
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate JSON, CSV and XML samples
+        run: |
+          python scripts/validate_sample.py examples/sample-inputs/sample.json
+          python scripts/validate_sample.py examples/sample-inputs/developer-api-response.json
+          python scripts/validate_sample.py examples/sample-inputs/messy-contacts.csv
+          python scripts/validate_sample.py examples/sample-inputs/loan-scenarios.csv
+          python scripts/validate_sample.py examples/sample-inputs/percentage-examples.csv
+          python scripts/validate_sample.py examples/sample-inputs/unit-conversion-cases.csv
+          python scripts/validate_sample.py examples/sample-inputs/health-fitness-scenarios.csv
+          python scripts/validate_sample.py examples/sample-inputs/construction-quantity-scenarios.csv
+          python scripts/validate_sample.py examples/sample-inputs/rebar-estimates.csv
+          python scripts/validate_sample.py examples/sample-inputs/brick-wall-scenarios.csv
+          python scripts/validate_sample.py examples/sample-inputs/finance-scenarios.csv
+          python scripts/validate_sample.py examples/sample-inputs/regex-test-cases.csv
+          python scripts/validate_sample.py examples/sample-inputs/sample.xml
+      - name: Compare text examples
+        run: python scripts/compare_text.py examples/sample-inputs/before.txt examples/sample-inputs/after.txt
