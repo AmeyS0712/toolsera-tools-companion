@@ -1,0 +1,4 @@
+case_id,unit_weight_kg_per_m,total_weight_kg,assumptions
+R-12-20,0.889,213.33,Approximate theoretical unit weight using diameter squared / 162; actual mass varies by product standard and tolerance
+R-16-10,1.58,189.63,Approximate theoretical unit weight using diameter squared / 162; actual mass varies by product standard and tolerance
+R-10-30,0.617,111.11,Approximate theoretical unit weight using diameter squared / 162; actual mass varies by product standard and tolerance

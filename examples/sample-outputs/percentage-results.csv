@@ -1,0 +1,5 @@
+case,formula,result,unit
+percent-of,15% of 2400,360.0,value
+part-of-whole,25 is what percent of 125,20.0,percent
+percentage-growth,percentage change from 1000 to 1200,20.0,percent
+discount,2400 after 15% decrease,2040.0,value

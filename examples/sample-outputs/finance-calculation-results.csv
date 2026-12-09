@@ -1,0 +1,5 @@
+scenario,calculation,monthly_emi_inr,total_payment_inr,total_interest_inr,assumptions,monthly_contribution_inr,estimated_future_value_inr,total_contributed_inr
+home-loan-demo,loan_emi,30373.81,7289715.16,3789715.16,Fixed monthly reducing-balance rate; excludes fees and taxes,,,
+car-loan-demo,loan_emi,16703.92,1002235.12,202235.12,Fixed monthly reducing-balance rate; excludes fees and taxes,,,
+monthly-sip-demo,monthly_sip_no_step_up,,,,Fixed monthly contribution; step-up input not applied; returns are not guaranteed,10000.0,2323390.76,1200000.0
+compound-growth-demo,loan_emi,1213.28,145593.11,45593.11,Fixed monthly reducing-balance rate; excludes fees and taxes,,,

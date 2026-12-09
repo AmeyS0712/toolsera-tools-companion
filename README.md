@@ -1,142 +1,107 @@
-# Toolsera Companion: Free Sample Data, Developer Utilities & Practical Guides
+# Toolsera Companion
 
-[![Validate sample files](https://github.com/AmeyS0712/toolsera-tools-companion/actions/workflows/validate.yml/badge.svg)](https://github.com/AmeyS0712/toolsera-tools-companion/actions/workflows/validate.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Python 3](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
+**Free sample datasets, calculator examples, developer utilities and practical guides.**
 
-A practical, open collection of **sample JSON, CSV, XML, YAML, SQL, regex and text files**, lightweight validation scripts, and workflow notes for developers, students, analysts, health learners and construction estimators.
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Sample data](https://img.shields.io/badge/data-fictional%20%26%20open-brightgreen.svg)](examples/)
 
-This repository accompanies **[Toolsera](https://toolsera.tools/)**, a collection of free online tools, calculators, converters and learning resources. Use the sample files here to practise common data-cleaning and formatting tasks, then open the relevant Toolsera utility when you want a quick browser-based workflow.
+A practical, open collection of **JSON, CSV, XML, YAML, SQL, regex and text examples** for developers, students, analysts, health learners and construction estimators. Includes sample inputs, expected outputs, lightweight Python helpers and step-by-step workflow notes.
 
-**No account is required to use Toolsera.** Review each tool's page for supported inputs, processing details and limitations before submitting real data.
+This companion project connects reusable examples with **[Toolsera](https://toolsera.tools/)** — free online tools, calculators, converters and learning resources. Start with sample data, understand the expected result, then try the relevant browser-based utility.
 
-> This is an independent companion resource maintained for the Toolsera project. The sample data is fictional and intended for learning, demos and testing only. Do not use it as real customer, financial or operational data.
+> **Sample-data notice:** All records are fictional and for learning, demos and testing only. Health and finance calculations are illustrative estimates, not medical, investment, tax or financial advice. Construction quantities are preliminary examples, not engineering or structural specifications.
 
-## Start here
+## Explore by task
 
-| Your task | Try this | Sample |
-|---|---|---|
-| Format or validate JSON | [JSON Formatter & Validator](https://toolsera.tools/tools/json-format) | [`sample.json`](examples/sample-inputs/sample.json) |
-| Create a QR code for a link or text | [QR Code Generator](https://toolsera.tools/tools/qr-generate) | [`qr-payload-examples.txt`](examples/sample-inputs/qr-payload-examples.txt) |
-| Calculate a loan instalment | [EMI Calculator](https://toolsera.tools/tools/emi-calc) | [`loan-scenarios.csv`](examples/sample-inputs/loan-scenarios.csv) |
-| Work out percentages | [Percentage Calculator](https://toolsera.tools/tools/percentage-calc) | [`percentage-examples.csv`](examples/sample-inputs/percentage-examples.csv) |
-| Count words and characters | [Word & Character Counter](https://toolsera.tools/tools/text-count) | [`sample-article.txt`](examples/sample-inputs/sample-article.txt) |
-| Convert measurements | [Unit Converter](https://toolsera.tools/tools/unit-convert) | [`unit-conversion-cases.csv`](examples/sample-inputs/unit-conversion-cases.csv) |
-| Explore health estimates | [Health & Fitness Calculators](https://toolsera.tools/health-fitness) | [`health-fitness-scenarios.csv`](examples/sample-inputs/health-fitness-scenarios.csv) |
-| Estimate concrete volume | [Concrete Volume Calculator](https://toolsera.tools/calculators/concrete-volume) | [`construction-quantity-scenarios.csv`](examples/sample-inputs/construction-quantity-scenarios.csv) |
-| Estimate reinforcement weight | [Rebar Weight Calculator](https://toolsera.tools/calculators/steel-weight) | [`rebar-estimates.csv`](examples/sample-inputs/rebar-estimates.csv) |
-| Estimate brick quantities | [Brick Calculator](https://toolsera.tools/calculators/brick-calculator) | [`brick-wall-scenarios.csv`](examples/sample-inputs/brick-wall-scenarios.csv) |
-| Compare finance assumptions | [Finance calculators](https://toolsera.tools/calculators) | [`finance-scenarios.csv`](examples/sample-inputs/finance-scenarios.csv) |
-| Clean or transform tabular data | [Spreadsheet & Data Tools](https://toolsera.tools/category/data) | [`messy-contacts.csv`](examples/sample-inputs/messy-contacts.csv) |
-| Browse all available utilities | [All Toolsera Tools](https://toolsera.tools/tools) | — |
+| Need | Toolsera utility | Sample input | Example output |
+|---|---|---|---|
+| Format and validate JSON | [JSON Formatter](https://toolsera.tools/tools/json-format) | [sample.json](examples/sample-inputs/sample.json) | [formatted JSON](examples/sample-outputs/formatted.json) |
+| Inspect an API response | [Developer tools](https://toolsera.tools/category/developer) | [developer-api-response.json](examples/sample-inputs/developer-api-response.json) | [formatted response](examples/sample-outputs/formatted-api-response.json) |
+| Test regular expressions | [Developer tools](https://toolsera.tools/category/developer) | [regex-test-cases.csv](examples/sample-inputs/regex-test-cases.csv) | [expected matches](examples/sample-outputs/regex-test-results.csv) |
+| Query sample SQL data | [Developer tools](https://toolsera.tools/category/developer) | [developer-sql-query.sql](examples/sample-inputs/developer-sql-query.sql) | [query explanation](examples/sample-outputs/sql-query-explanation.md) |
+| Estimate BMI, calories and pace | [Health & fitness tools](https://toolsera.tools/health-fitness) | [health-fitness-scenarios.csv](examples/sample-inputs/health-fitness-scenarios.csv) | [illustrative estimates](examples/sample-outputs/health-fitness-estimates.csv) |
+| Estimate concrete volume | [Concrete volume calculator](https://toolsera.tools/calculators/concrete-volume) | [construction-quantity-scenarios.csv](examples/sample-inputs/construction-quantity-scenarios.csv) | [volume estimates](examples/sample-outputs/construction-volume-estimates.csv) |
+| Estimate brick quantities | [Construction calculators](https://toolsera.tools/calculators) | [brick-wall-scenarios.csv](examples/sample-inputs/brick-wall-scenarios.csv) | [brick estimates](examples/sample-outputs/brick-quantity-estimates.csv) |
+| Estimate reinforcement weight | [Steel weight calculator](https://toolsera.tools/calculators/steel-weight) | [rebar-estimates.csv](examples/sample-inputs/rebar-estimates.csv) | [calculated weight estimates](examples/sample-outputs/rebar-weight-estimates.csv) |
+| Compare loan and investment scenarios | [Finance calculators](https://toolsera.tools/calculators) | [finance-scenarios.csv](examples/sample-inputs/finance-scenarios.csv) | [illustrative calculations](examples/sample-outputs/finance-calculation-results.csv) |
+| Calculate a loan EMI | [Finance calculators](https://toolsera.tools/calculators) | [loan-scenarios.csv](examples/sample-inputs/loan-scenarios.csv) | [EMI results](examples/sample-outputs/loan-emi-results.csv) |
+| Work through percentage examples | [Calculators](https://toolsera.tools/calculators) | [percentage-examples.csv](examples/sample-inputs/percentage-examples.csv) | [calculated results](examples/sample-outputs/percentage-results.csv) |
+| Convert common units | [Unit converter](https://toolsera.tools/tools/unit-convert) | [unit-conversion-cases.csv](examples/sample-inputs/unit-conversion-cases.csv) | [reference conversions](examples/sample-outputs/unit-conversion-results.csv) |
+| Clean a CSV contact list | [Data tools](https://toolsera.tools/category/data) | [messy-contacts.csv](examples/sample-inputs/messy-contacts.csv) | [cleaned example](examples/sample-outputs/cleaned-contacts.csv) |
+| Create a QR code | [QR Code Generator](https://toolsera.tools/tools/qr-generate) | [QR payloads](examples/sample-inputs/qr-payload-examples.txt) | [payload reference](examples/sample-outputs/qr-payload-reference.txt) |
+| Compare text revisions | [Text tools](https://toolsera.tools/category/text) | [before.txt](examples/sample-inputs/before.txt) / [after.txt](examples/sample-inputs/after.txt) | [comparison summary](examples/sample-outputs/text-comparison-summary.md) |
 
-## What's included
+## What is included?
 
-- **Sample inputs:** intentionally small, fictional datasets for practising common workflows.
-- **Sample outputs:** examples of what a cleaned or transformed result can look like.
-- **Python helpers:** dependency-free scripts to validate JSON, CSV and XML files and compare text files.
-- **Guides:** practical steps, common mistakes, privacy reminders and suggested tool workflows.
-- **Contribution templates:** a clear way to suggest better examples, fixes and new workflows.
+- **Sample inputs:** compact, fictional datasets with realistic edge cases.
+- **Expected outputs:** paired examples for calculations, formatting, data cleanup, regex matching, QR payloads and text comparisons; notes explain cases where results depend on external data.
+- **Python helpers:** dependency-free JSON, CSV and XML validation plus text-file comparison.
+- **Practical guides:** workflows, common mistakes, assumptions and privacy reminders.
+- **Contribution templates:** a way to suggest new examples and improvements.
 
 ## Quick start
 
-Clone the repository:
-
-```bash
-git clone https://github.com/AmeyS0712/toolsera-tools-companion.git
-cd toolsera-tools-companion
-```
-
-Run the sample validator with Python 3.9 or later:
+Browse and download files directly from GitHub, or use the repository's **Code → Download ZIP** option. To run the helper scripts locally, extract the repository and use Python 3.9 or later:
 
 ```bash
 python scripts/validate_sample.py examples/sample-inputs/sample.json
 python scripts/validate_sample.py examples/sample-inputs/messy-contacts.csv
 python scripts/validate_sample.py examples/sample-inputs/sample.xml
-```
 
-Compare two text files:
-
-```bash
 python scripts/compare_text.py examples/sample-inputs/before.txt examples/sample-inputs/after.txt
 ```
 
 No third-party Python packages are required.
 
-## Sample files
+## Browse the repository
 
-| File | What it demonstrates |
+| Folder | Contents |
 |---|---|
-| [`sample.json`](examples/sample-inputs/sample.json) | Nested objects, arrays, booleans, numbers and strings |
-| [`messy-contacts.csv`](examples/sample-inputs/messy-contacts.csv) | Whitespace, inconsistent casing, blank cells and duplicate-like rows |
-| [`loan-scenarios.csv`](examples/sample-inputs/loan-scenarios.csv) | Fictional loan inputs for EMI practice |
-| [`percentage-examples.csv`](examples/sample-inputs/percentage-examples.csv) | Percentage-of, change, increase and decrease examples |
-| [`unit-conversion-cases.csv`](examples/sample-inputs/unit-conversion-cases.csv) | Measurement conversion practice cases |
-| [`sample.xml`](examples/sample-inputs/sample.xml) | A small nested XML document |
-| [`sample.yaml`](examples/sample-inputs/sample.yaml) | Human-readable configuration-style data |
-| [`before.txt`](examples/sample-inputs/before.txt) and [`after.txt`](examples/sample-inputs/after.txt) | A simple text-cleanup and comparison exercise |
-| [`qr-payload-examples.txt`](examples/sample-inputs/qr-payload-examples.txt) | Safe example payloads for QR-code testing |
-| [`sample-article.txt`](examples/sample-inputs/sample-article.txt) | Text for word-count and readability exercises |
-
-Expected outputs are provided in [`examples/sample-outputs/`](examples/sample-outputs/). They are illustrative, not a guarantee that every external tool will produce byte-for-byte identical formatting.
+| [`examples/sample-inputs/`](examples/sample-inputs/) | Original practice datasets |
+| [`examples/sample-outputs/`](examples/sample-outputs/) | Expected results and worked examples |
+| [`docs/`](docs/) | Workflow guides, privacy notes and publishing checklist |
+| [`scripts/`](scripts/) | Local validation and comparison helpers |
+| [`.github/`](.github/) | Issue templates and automated sample validation |
 
 ## Guides
 
-- [Getting started: sample-to-result workflow](docs/getting-started.md)
+- [Getting started](docs/getting-started.md)
 - [JSON formatting and validation](docs/json-workflow.md)
 - [Cleaning and checking CSV data](docs/csv-workflow.md)
 - [Text comparison and cleanup](docs/text-workflow.md)
 - [Health, construction and finance examples](docs/health-construction-finance.md)
 - [Formats, privacy and safe sample data](docs/formats-and-privacy.md)
-- [Health, construction and finance examples](docs/health-construction-finance.md)
 - [Sharing Toolsera links and embedding guidance](docs/sharing-and-embedding.md)
-- [GitHub repository setup and discovery checklist](docs/github-discovery.md)
+- [GitHub repository setup and discovery](docs/github-discovery.md)
 
-## Health, construction and finance calculators
+## More Toolsera resources
 
-- **Health & Fitness:** [BMI, body fat, BMR, daily calorie needs, activity estimates, running pace and cycle-date estimates](https://toolsera.tools/health-fitness). See the [health formula references](https://toolsera.tools/health-fitness/references).
-- **Construction:** [Concrete volume](https://toolsera.tools/calculators/concrete-volume), [brick quantity](https://toolsera.tools/calculators/brick-calculator) and [rebar weight](https://toolsera.tools/calculators/steel-weight), with more quantity calculators in the directory.
-- **Finance:** [EMI](https://toolsera.tools/tools/emi-calc), [SIP](https://toolsera.tools/calculators/sip-calculator), [compound interest](https://toolsera.tools/calculators/compound-interest-calculator) and [home loan EMI](https://toolsera.tools/calculators/home-loan-calculator).
-
-Health outputs are estimates, not medical advice. Construction outputs are preliminary quantity estimates, not structural design or procurement specifications. Finance outputs are assumption-based illustrations, not investment advice or guaranteed returns.
-
-## Explore Toolsera by task
-
-Toolsera groups focused utilities so you can go directly to the workflow you need:
-
-- [Developer tools](https://toolsera.tools/tools) — format, validate, minify and inspect common code and data formats.
-- [Spreadsheet and data tools](https://toolsera.tools/category/data) — convert and clean CSV, TSV, JSON and XML data.
-- [Text and writing utilities](https://toolsera.tools/tools) — count, clean, compare and transform text.
-- [Converters](https://toolsera.tools/converters) — convert common measurement and data formats.
-- [Everyday calculators](https://toolsera.tools/category/calculators) — percentages, discounts, taxes, dates, age and other everyday calculations.
-- [Guides and worked examples](https://toolsera.tools/guides) — practical explanations that connect a task to the relevant tool.
-- [About Toolsera](https://toolsera.tools/about) — product overview and service information.
+- [All online tools](https://toolsera.tools/tools)
+- [Developer tools](https://toolsera.tools/category/developer)
+- [Health and fitness](https://toolsera.tools/health-fitness)
+- [Construction and finance calculators](https://toolsera.tools/calculators)
+- [Data tools](https://toolsera.tools/category/data)
+- [Text tools](https://toolsera.tools/category/text)
+- [Guides and tutorials](https://toolsera.tools/guides)
+- [About Toolsera](https://toolsera.tools/about)
 
 ## Privacy and responsible use
 
-The examples in this repository are synthetic. Keep it that way when contributing: do not add real names, email addresses, phone numbers, account identifiers, API keys, access tokens, health records or customer exports.
+Use the synthetic examples in this repository when learning or testing. Do not commit real names, email addresses, phone numbers, account identifiers, API keys, access tokens, health records or customer exports.
 
-Toolsera's processing model can differ by tool. Some tools send submitted content to the server for processing, while certain calculators run in the browser. Check the individual tool page and [Toolsera's privacy policy](https://toolsera.tools/privacy) before using any service with non-public information. When in doubt, use dummy data.
+Toolsera's processing model can vary by utility. Check the individual tool page and [privacy policy](https://toolsera.tools/privacy) before submitting non-public information. When in doubt, use dummy data.
 
 ## Contributing
 
-Suggestions are welcome: better edge-case samples, clearer guides, bug reports and small dependency-free helper scripts.
+Contributions are welcome when they make the repository more useful as a standalone resource: new edge-case datasets, clearer explanations, reproducible bug reports and small helper scripts.
 
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
-2. Open an issue using one of the [issue templates](.github/ISSUE_TEMPLATE/).
-3. Keep examples small, synthetic, documented and easy to reproduce.
-4. Run the validator locally before opening a pull request.
+Read [CONTRIBUTING.md](CONTRIBUTING.md), keep sample data fictional, and run the local validation scripts before submitting a pull request.
 
-## Project links
+## Project information
 
-- **Website:** https://toolsera.tools/
-- **All tools:** https://toolsera.tools/tools
-- **Guides:** https://toolsera.tools/guides
-- **Issues:** use the repository's Issues tab
-- **License:** [MIT](LICENSE)
+- Website: [toolsera.tools](https://toolsera.tools/)
+- License: [MIT](LICENSE)
+- Citation metadata: [CITATION.cff](CITATION.cff)
 
-If this repository helped with a workflow, consider starring it, sharing it with a colleague, or contributing an additional reusable sample. Please link to the specific guide or sample that was useful rather than adding unrelated promotional links.
-
----
-
-*Toolsera Companion is a practical learning and testing resource. It is not an official standard, a data-quality certification, financial advice or a substitute for validating important production data.*
+If a sample or guide helps with a real task, consider starring the repository or sharing the specific resource with someone who may find it useful. Please use relevant links in context; avoid unrelated promotional posts, hidden links or artificial link schemes.

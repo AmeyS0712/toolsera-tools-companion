@@ -1,0 +1,4 @@
+case_id,base_volume_m3,volume_with_waste_m3,assumptions
+C-SLAB-01,2.4,2.52,"Geometric volume plus stated waste; excludes formwork, reinforcement, overbreak and site-specific adjustments"
+C-BEAM-01,0.414,0.435,"Geometric volume plus stated waste; excludes formwork, reinforcement, overbreak and site-specific adjustments"
+C-FOOT-01,1.012,1.083,"Geometric volume plus stated waste; excludes formwork, reinforcement, overbreak and site-specific adjustments"

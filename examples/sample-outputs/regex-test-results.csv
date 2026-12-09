@@ -1,0 +1,4 @@
+case_id,expected_match_count,matched_text,purpose
+RX-01,1,INV-2048,Valid inventory code
+RX-02,1,demo@example.com,Reserved example.com email match
+RX-03,1,2026-04-09,ISO-like date substring

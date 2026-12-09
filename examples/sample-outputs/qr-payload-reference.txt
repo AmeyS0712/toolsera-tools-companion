@@ -1,0 +1,6 @@
+The input file contains three safe QR payload examples:
+1. URL: https://example.com/demo
+2. Plain text: Hello from a sample QR code.
+3. Fictional Wi-Fi payload: Example-Demo-Network
+
+This text file documents the payloads; it is not a generated QR image. Never encode real passwords or private information in public examples.

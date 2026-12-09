@@ -1,0 +1,26 @@
+{
+  "requestId": "req_demo_00042",
+  "status": "success",
+  "timestamp": "2026-01-15T10:30:00Z",
+  "data": {
+    "user": {
+      "id": 1001,
+      "displayName": "Alex Example",
+      "email": "alex@example.com"
+    },
+    "permissions": [
+      "read:profile",
+      "write:notes"
+    ],
+    "preferences": {
+      "theme": "dark",
+      "notifications": true
+    }
+  },
+  "pagination": {
+    "page": 1,
+    "pageSize": 20,
+    "totalItems": 1
+  },
+  "demoData": true
+}

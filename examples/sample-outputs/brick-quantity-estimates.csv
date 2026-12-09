@@ -1,0 +1,3 @@
+case_id,wall_area_m2,estimated_bricks_before_waste,estimated_bricks_with_waste,assumptions
+B-WALL-01,15.0,750,788,Single wythe; nominal face dimensions plus mortar joint; excludes openings and site-specific bond adjustments
+B-WALL-02,11.2,560,600,Single wythe; nominal face dimensions plus mortar joint; excludes openings and site-specific bond adjustments

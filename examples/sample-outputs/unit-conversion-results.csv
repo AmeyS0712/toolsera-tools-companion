@@ -1,0 +1,5 @@
+case,value,from_unit,to_unit,expected_result,note
+kilometres-to-metres,2,kilometre,metre,2000,Reference conversion for the stated units
+celsius-to-fahrenheit,0,celsius,fahrenheit,32,Reference conversion for the stated units
+kilograms-to-grams,1.5,kilogram,gram,1500,Reference conversion for the stated units
+hours-to-minutes,2,hour,minute,120,Reference conversion for the stated units

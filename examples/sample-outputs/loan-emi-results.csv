@@ -1,0 +1,4 @@
+scenario,monthly_emi,total_repayment,total_interest,currency,assumptions
+demo-home,20758.36,1245501.31,245501.31,INR,Fixed monthly reducing-balance calculation; excludes fees and taxes
+demo-car,16251.22,585043.98,85043.98,INR,Fixed monthly reducing-balance calculation; excludes fees and taxes
+demo-personal,11768.37,282440.83,32440.83,INR,Fixed monthly reducing-balance calculation; excludes fees and taxes
