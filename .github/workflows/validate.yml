@@ -22,6 +22,9 @@ jobs:
         run: |
           python scripts/validate_sample.py examples/sample-inputs/sample.json
           python scripts/validate_sample.py examples/sample-inputs/developer-api-response.json
+          python scripts/validate_sample.py examples/sample-inputs/developer-openapi-fragment.json
+          python scripts/validate_sample.py examples/sample-inputs/developer-json-schema.json
+          python scripts/validate_sample.py examples/sample-inputs/developer-api-error.json
           python scripts/validate_sample.py examples/sample-inputs/messy-contacts.csv
           python scripts/validate_sample.py examples/sample-inputs/loan-scenarios.csv
           python scripts/validate_sample.py examples/sample-inputs/percentage-examples.csv
