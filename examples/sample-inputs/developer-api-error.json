@@ -1,0 +1,14 @@
+{
+  "error": {
+    "code": "ITEM_NOT_FOUND",
+    "message": "The requested demo item does not exist.",
+    "requestId": "req_demo_001",
+    "details": {
+      "itemId": "DEMO-999"
+    }
+  },
+  "meta": {
+    "fictional": true,
+    "retryable": false
+  }
+}

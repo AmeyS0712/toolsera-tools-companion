@@ -32,6 +32,14 @@ This companion project connects reusable examples with **[Toolsera](https://tool
 | Create a QR code | [QR Code Generator](https://toolsera.tools/tools/qr-generate) | [QR payloads](examples/sample-inputs/qr-payload-examples.txt) | [payload reference](examples/sample-outputs/qr-payload-reference.txt) |
 | Compare text revisions | [Text tools](https://toolsera.tools/category/text) | [before.txt](examples/sample-inputs/before.txt) / [after.txt](examples/sample-inputs/after.txt) | [comparison summary](examples/sample-outputs/text-comparison-summary.md) |
 
+## Interactive browser playground
+
+Try JSON formatting, CSV preview, text comparison and regex matching in a small static page. The demos run locally in your browser and do not upload pasted input.
+
+- Source files: [`playground/`](playground/)
+- Deployment: the included `Deploy playground to GitHub Pages` workflow publishes the `playground/` directory. In repository Settings → Pages, select **GitHub Actions** as the source if prompted.
+- After deployment, GitHub displays the published URL in the Pages environment and workflow run.
+
 ## What is included?
 
 - **Sample inputs:** compact, fictional datasets with realistic edge cases.
@@ -62,6 +70,7 @@ No third-party Python packages are required.
 | [`examples/sample-outputs/`](examples/sample-outputs/) | Expected results and worked examples |
 | [`docs/`](docs/) | Workflow guides, privacy notes and publishing checklist |
 | [`scripts/`](scripts/) | Local validation and comparison helpers |
+| [`playground/`](playground/) | Browser-based JSON, CSV, text and regex demos |
 | [`.github/`](.github/) | Issue templates and automated sample validation |
 
 ## Guides
@@ -71,6 +80,7 @@ No third-party Python packages are required.
 - [Cleaning and checking CSV data](docs/csv-workflow.md)
 - [Text comparison and cleanup](docs/text-workflow.md)
 - [Health, construction and finance examples](docs/health-construction-finance.md)
+- [Developer reference examples](docs/developer-reference.md)
 - [Formats, privacy and safe sample data](docs/formats-and-privacy.md)
 - [Sharing Toolsera links and embedding guidance](docs/sharing-and-embedding.md)
 - [GitHub repository setup and discovery](docs/github-discovery.md)
