@@ -1,0 +1,4 @@
+case_id,work_type,length_m,width_m,depth_or_thickness_m,waste_percent,notes
+C-SLAB-01,concrete_slab,5,4,0.12,5,rectangular slab volume example
+C-BEAM-01,concrete_beam,4,0.23,0.45,5,beam dimensions represented as length x width x depth
+C-FOOT-01,concrete_footing,1.5,1.5,0.45,7,square footing example

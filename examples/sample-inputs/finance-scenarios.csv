@@ -1,0 +1,5 @@
+scenario,principal_inr,annual_rate_percent,tenure_years,monthly_contribution_inr,annual_step_up_percent
+home-loan-demo,3500000,8.5,20,0,0
+car-loan-demo,800000,9.25,5,0,0
+monthly-sip-demo,0,12,10,10000,10
+compound-growth-demo,100000,8,10,0,0

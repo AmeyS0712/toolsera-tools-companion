@@ -1,0 +1,15 @@
+# Fictional application configuration for format/convert exercises
+application:
+  name: sample-service
+  environment: development
+  debug: false
+server:
+  host: localhost
+  port: 8080
+features:
+  audit_log: true
+  beta_dashboard: false
+database:
+  host: db.example.com
+  port: 5432
+  database: sample_app

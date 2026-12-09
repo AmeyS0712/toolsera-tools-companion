@@ -1,0 +1,4 @@
+case_id,bar_diameter_mm,bar_length_m,bar_count,expected_approx_weight_kg
+R-12-20,12,12,20,213.33
+R-16-10,16,12,10,227.56
+R-10-30,10,6,30,111.11

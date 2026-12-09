@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Toolsera Companion in teaching, documentation, or a project, cite the repository URL."
+title: "Toolsera Companion"
+type: software
+authors:
+  - name: Toolsera
+    affiliation: "https://toolsera.tools/"
+license: MIT
+url: "https://github.com/AmeyS0712/toolsera-tools-companion"

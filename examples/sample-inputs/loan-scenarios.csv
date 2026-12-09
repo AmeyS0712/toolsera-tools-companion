@@ -1,0 +1,4 @@
+scenario,principal,annual_interest_rate_percent,tenure_years,currency
+demo-home,1000000,9.0,5,INR
+demo-car,500000,10.5,3,INR
+demo-personal,250000,12.0,2,INR

@@ -1,0 +1,5 @@
+A small sample dataset makes it easier to test a workflow before using a real export. Start with a few rows, check the output, and confirm that the transformation preserves the fields you need.
+
+For structured data, validate the format first. Then inspect empty values, repeated records, inconsistent labels and unexpected whitespace. Keep an untouched copy of the original file so you can compare the result and repeat the process if necessary.
+
+Use fictional values in tutorials and public examples. Real customer records, access tokens and personal information should never be committed to a public repository.

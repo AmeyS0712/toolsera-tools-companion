@@ -1,0 +1,4 @@
+case_id,pattern,sample_text,expected_match_count,purpose
+RX-01,^[A-Z]{3}-[0-9]{4}$,INV-2048,1,validate a simple uppercase inventory code
+RX-02,\b[A-Za-z0-9._%+-]+@example\.com\b,Contact demo@example.com,1,find a reserved example.com email address
+RX-03,\d{4}-\d{2}-\d{2},Created 2026-04-09,1,find an ISO-like date string

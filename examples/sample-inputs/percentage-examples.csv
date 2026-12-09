@@ -1,0 +1,5 @@
+case,mode,value_a,value_b,expected_result,notes
+percent-of,percent_of,15,2400,360,15 percent of 2400
+part-of-whole,what_percent,25,125,20,25 is 20 percent of 125
+percentage-growth,change,1000,1200,20,Increase from 1000 to 1200
+discount,decrease,15,2400,2040,2400 after a 15 percent decrease

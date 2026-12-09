@@ -1,0 +1,7 @@
+record_id,name,department,email,city,active
+101,Alex Morgan,Operations,alex.morgan@example.com,New Delhi,true
+102,Priya Shah,Sales,priya.shah@example.com,Mumbai,true
+103,Jordan Lee,Support,,Bengaluru,false
+104,Alex Morgan,Operations,alex.morgan@example.com,New Delhi,true
+105,Sam Taylor,Marketing,sam.taylor@example.com,Pune,true
+106,Casey Rivera,Finance,casey.rivera@example.com,Hyderabad,

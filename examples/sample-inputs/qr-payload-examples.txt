@@ -1,0 +1,13 @@
+# Safe example payloads for QR code practice
+# Replace with your own non-sensitive test content before generating a code.
+
+Website URL:
+https://example.com/demo
+
+Plain text:
+Hello from a sample QR code.
+
+Wi-Fi example (fictional):
+WIFI:T:WPA;S:Example-Demo-Network;P:replace-this-password;;
+
+Reminder: never encode real Wi-Fi passwords, private contact details or payment credentials in public sample files.

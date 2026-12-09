@@ -1,0 +1,15 @@
+project: sample-inventory
+generated_for: Toolsera Companion
+environment: demo
+fictional_data: true
+items:
+  - sku: DEMO-1001
+    name: Reusable bottle
+    category: accessories
+    price: 12.50
+    in_stock: true
+  - sku: DEMO-1002
+    name: Notebook
+    category: stationery
+    price: 4.25
+    in_stock: false

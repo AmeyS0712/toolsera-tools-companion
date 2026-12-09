@@ -1,0 +1,41 @@
+{
+  "project": "sample-inventory",
+  "generatedFor": "Toolsera Companion",
+  "environment": "demo",
+  "items": [
+    {
+      "sku": "DEMO-1001",
+      "name": "Reusable bottle",
+      "category": "accessories",
+      "price": 12.5,
+      "inStock": true,
+      "tags": [
+        "reusable",
+        "steel"
+      ]
+    },
+    {
+      "sku": "DEMO-1002",
+      "name": "Notebook",
+      "category": "stationery",
+      "price": 4.25,
+      "inStock": false,
+      "tags": [
+        "paper",
+        "A5"
+      ]
+    },
+    {
+      "sku": "DEMO-1003",
+      "name": "Desk lamp",
+      "category": "home-office",
+      "price": 28.0,
+      "inStock": true,
+      "tags": []
+    }
+  ],
+  "metadata": {
+    "currency": "USD",
+    "fictionalData": true
+  }
+}

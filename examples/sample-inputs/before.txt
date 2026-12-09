@@ -1,0 +1,5 @@
+Toolsera   Companion
+Sample data is useful for testing.
+
+This line has extra spaces.
+The old version contains this sentence.

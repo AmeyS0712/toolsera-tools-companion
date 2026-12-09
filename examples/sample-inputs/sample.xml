@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog generatedFor="Toolsera Companion" dataType="fictional">
+  <item id="DEMO-1001">
+    <name>Reusable bottle</name>
+    <category>accessories</category>
+    <price currency="USD">12.50</price>
+    <inStock>true</inStock>
+  </item>
+  <item id="DEMO-1002">
+    <name>Notebook</name>
+    <category>stationery</category>
+    <price currency="USD">4.25</price>
+    <inStock>false</inStock>
+  </item>
+</catalog>

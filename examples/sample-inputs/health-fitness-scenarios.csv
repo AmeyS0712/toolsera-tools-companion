@@ -1,0 +1,4 @@
+case_id,age_years,sex_equation_option,weight_kg,height_cm,activity_level,distance_km,elapsed_minutes,notes
+H-DEMO-01,30,men,72,175,moderate,5,28,fictional demonstration values only
+H-DEMO-02,35,women,64,165,light,3,20,fictional demonstration values only
+H-DEMO-03,28,men,85,182,high,10,55,fictional demonstration values only
