@@ -32,6 +32,16 @@ This companion project connects reusable examples with **[Toolsera](https://tool
 | Create a QR code | [QR Code Generator](https://toolsera.tools/tools/qr-generate) | [QR payloads](examples/sample-inputs/qr-payload-examples.txt) | [payload reference](examples/sample-outputs/qr-payload-reference.txt) |
 | Compare text revisions | [Text tools](https://toolsera.tools/category/text) | [before.txt](examples/sample-inputs/before.txt) / [after.txt](examples/sample-inputs/after.txt) | [comparison summary](examples/sample-outputs/text-comparison-summary.md) |
 
+## Embed calculators and guides
+
+Put a Toolsera calculator or guide on your own site with one iframe, free and without an API key:
+
+```html
+<iframe src="https://toolsera.tools/embed/circle" title="Circle calculator" loading="lazy" style="width:100%;min-height:430px;border:0;border-radius:14px" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+```
+
+See the [embedding guide](docs/embedding.md), the [examples](examples/embed/), the [developer reference](https://toolsera.tools/embed-docs) or the [JSON catalog](https://toolsera.tools/embed/catalog.json). Keep the "Powered by Toolsera" credit visible.
+
 ## Interactive browser playground
 
 Try JSON formatting, CSV preview, text comparison and regex matching in a small static page. The demos run locally in your browser and do not upload pasted input.
@@ -76,6 +86,7 @@ No third-party Python packages are required.
 ## Guides
 
 - [Getting started](docs/getting-started.md)
+- [Embed calculators and guides](docs/embedding.md)
 - [JSON formatting and validation](docs/json-workflow.md)
 - [Cleaning and checking CSV data](docs/csv-workflow.md)
 - [Text comparison and cleanup](docs/text-workflow.md)

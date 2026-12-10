@@ -31,6 +31,4 @@ Use descriptive anchor text that explains the destination. Do not add hidden lin
 
 ## About embedding
 
-This repository currently documents direct links to Toolsera's public tool pages. It does **not** provide an official iframe embed API, embeddable JavaScript package or hosted widget code. Do not place Toolsera pages in an iframe or describe a tool as embeddable unless Toolsera publishes and documents that capability.
-
-A future embed release should include a stable embed URL or package, allowed-origin policy, sizing guidance, accessibility notes, versioning and clear privacy disclosures.
+Toolsera publishes iframe widgets for selected calculators and for its guides. See [Embed Toolsera calculators and guides](embedding.md) for snippets, widget IDs and terms. Only the `/embed/` URLs are meant to be framed; link to normal tool pages instead of placing them in an iframe.
